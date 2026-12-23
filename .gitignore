@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+scripts/rules_config.json
+01_原始账单/
+02_月度账本/
+03_资产负债快照/
+*.csv
+*.xlsx
